@@ -1,0 +1,330 @@
+/* Overlay */
+.agent-detail-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn 0.15s ease-out;
+  padding: 16px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Main panel — FF7 blue box */
+.agent-detail {
+  background: linear-gradient(135deg, var(--ff7-gradient-start) 0%, var(--ff7-gradient-end) 100%);
+  border: 2px solid #848484;
+  border-right-color: #303030;
+  border-bottom-color: #303030;
+  outline: 2px solid #303030;
+  outline-offset: 2px;
+  border-radius: 4px;
+  box-shadow:
+    inset 2px 2px 0 0 #585858,
+    inset -2px -2px 0 0 #181818;
+  padding: 20px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.2s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Header */
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 8px;
+}
+
+.detail-title {
+  font-size: 14px;
+  color: #00cccc;
+  text-shadow: var(--ff7-text-shadow);
+  margin: 0;
+}
+
+.detail-close {
+  background: none;
+  border: none;
+  color: #a0a0c0;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  font-family: 'Press Start 2P', monospace;
+}
+
+.detail-close:hover {
+  color: #ffffff;
+}
+
+/* Body layout */
+.detail-body {
+  display: flex;
+  gap: 24px;
+}
+
+/* Left column — portrait */
+.detail-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+}
+
+.detail-portrait {
+  width: 96px;
+  height: 96px;
+  overflow: hidden;
+}
+
+.detail-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+
+.detail-emoji {
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.detail-name {
+  font-size: 12px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+  text-align: center;
+}
+
+.detail-role {
+  font-size: 8px;
+  color: #a0a0c0;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.detail-level {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.detail-level .level-label {
+  color: #00cccc;
+  font-size: 10px;
+  margin-right: 4px;
+}
+
+.detail-level .level-value {
+  color: #ffffff;
+  font-size: 14px;
+  text-shadow: var(--ff7-text-shadow);
+}
+
+/* Right column — data */
+.detail-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Sections */
+.detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section-label {
+  font-size: 8px;
+  color: #00cccc;
+  text-shadow: var(--ff7-text-shadow);
+  letter-spacing: 2px;
+}
+
+.detail-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Equipment */
+.equip-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.equip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.equip-key {
+  font-size: 8px;
+  color: #a0a0c0;
+  text-transform: uppercase;
+}
+
+.equip-value {
+  font-size: 8px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+  text-align: right;
+}
+
+/* Materia */
+.materia-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.materia-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.materia-orb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.3);
+}
+
+.materia-name {
+  font-size: 8px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+}
+
+/* Skills */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  font-size: 7px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 3px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Tasks/Missions */
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-status {
+  font-size: 8px;
+  width: 12px;
+  text-align: center;
+}
+
+.task-status.active {
+  color: #44ff44;
+}
+
+.task-status.queued {
+  color: #ffcc00;
+}
+
+.task-status.done {
+  color: #a0a0c0;
+}
+
+.task-name {
+  font-size: 8px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+}
+
+.detail-standby-tag {
+  color: #888;
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .agent-detail {
+    padding: 14px;
+    max-height: 85vh;
+  }
+
+  .detail-body {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .detail-left {
+    flex-direction: row;
+    gap: 16px;
+    min-width: 0;
+    align-items: center;
+  }
+
+  .detail-portrait {
+    width: 64px;
+    height: 64px;
+  }
+
+  .detail-left .detail-name,
+  .detail-left .detail-role,
+  .detail-left .detail-level {
+    text-align: left;
+  }
+
+  .section-label {
+    font-size: 7px;
+  }
+
+  .equip-key,
+  .equip-value,
+  .materia-name,
+  .task-name {
+    font-size: 7px;
+  }
+
+  .skill-tag {
+    font-size: 6px;
+    padding: 2px 6px;
+  }
+}

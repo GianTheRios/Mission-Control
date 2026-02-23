@@ -1,0 +1,121 @@
+.menu-panel {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  background: linear-gradient(135deg, var(--ff7-gradient-start) 0%, var(--ff7-gradient-end) 100%);
+  border: 2px solid #848484;
+  border-right-color: #303030;
+  border-bottom-color: #303030;
+  outline: 2px solid #303030;
+  outline-offset: 2px;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 
+    inset 2px 2px 0 0 #585858,
+    inset -2px -2px 0 0 #181818;
+  min-width: 300px;
+}
+
+.menu-options {
+  min-width: 140px;
+}
+
+.menu-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.menu-item:hover,
+.menu-item.hovered {
+  background: rgba(90, 90, 158, 0.3);
+  transform: translateX(4px);
+}
+
+.menu-item.selected {
+  background: rgba(90, 90, 158, 0.5);
+}
+
+.menu-cursor {
+  width: 16px;
+  color: var(--ff7-text);
+  font-size: 10px;
+  animation: cursor-blink 0.8s step-end infinite;
+}
+
+@keyframes cursor-blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0.3;
+  }
+}
+
+.menu-label {
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+  letter-spacing: 1px;
+}
+
+/* Detail panel handled by DetailPanel.css */
+
+/* Responsive — Tablet */
+@media (max-width: 768px) {
+  .menu-panel {
+    flex-direction: column;
+  }
+}
+
+/* Responsive — Mobile */
+@media (max-width: 500px) {
+  .menu-panel {
+    flex-direction: column;
+    padding: 12px;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .menu-options {
+    min-width: 0;
+  }
+
+  .menu-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+  }
+
+  .menu-item {
+    padding: 8px 4px;
+    font-size: 8px;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .menu-item:hover,
+  .menu-item.hovered {
+    transform: none;
+  }
+
+  .menu-cursor {
+    width: 10px;
+    font-size: 8px;
+  }
+
+  .menu-label {
+    letter-spacing: 0;
+  }
+}

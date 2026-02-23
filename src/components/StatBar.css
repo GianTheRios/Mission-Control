@@ -1,0 +1,66 @@
+.stat-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: #00cccc;
+  text-shadow: var(--ff7-text-shadow);
+  min-width: 45px;
+  letter-spacing: 1px;
+}
+
+.stat-bar-container {
+  flex: 1;
+  height: 14px;
+  background: #000010;
+  border: 2px solid #848484;
+  border-right-color: #303030;
+  border-bottom-color: #303030;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 
+    inset 3px 3px 6px rgba(0, 0, 0, 0.8),
+    inset 1px 1px 2px rgba(0, 0, 0, 0.6),
+    inset -1px -1px 0 0 #181818;
+}
+
+.stat-bar-fill {
+  height: 100%;
+  transition: width 0.5s ease-out;
+  background: linear-gradient(180deg, #f0909c 0%, #d06070 40%, #f0909c 60%, #e88090 100%) !important;
+  box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.3), inset 0 2px 1px rgba(255, 255, 255, 0.15);
+}
+
+.stat-value {
+  font-size: 9px;
+  min-width: 70px;
+  text-align: right;
+  color: #ffffff;
+  text-shadow: var(--ff7-text-shadow);
+  font-family: 'Press Start 2P', cursive;
+}
+
+/* All bars use the same red fill */
+
+@media (max-width: 500px) {
+  .stat-bar {
+    gap: 4px;
+  }
+
+  .stat-label {
+    font-size: 8px;
+    min-width: 28px;
+  }
+
+  .stat-bar-container {
+    height: 10px;
+  }
+
+  .stat-value {
+    font-size: 7px;
+    min-width: 50px;
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "research-to-content",
+  "name": "Research → Content",
+  "description": "Scout researches a topic, then Copysmith creates content from the findings",
+  "icon": "🔍→✍️",
+  "estimatedTime": "3-5 min",
+  "estimatedCost": "$0.05-0.15",
+  "variables": [
+    {
+      "name": "topic",
+      "label": "Research Topic",
+      "placeholder": "e.g., TikTok trends for meal prep apps",
+      "required": true
+    },
+    {
+      "name": "contentType",
+      "label": "Content Type",
+      "placeholder": "e.g., TikTok hooks, Twitter threads, blog post",
+      "default": "TikTok hooks"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "agent": "scout",
+      "name": "Research",
+      "task": "Research {topic}. Find: 1) Current trends, 2) What's working for competitors, 3) Content gaps. Write a concise report with specific examples.",
+      "model": "kimi",
+      "outputKey": "research",
+      "estimatedTime": "2-3 min"
+    },
+    {
+      "step": 2,
+      "agent": "copysmith",
+      "name": "Create Content",
+      "task": "Create 3 {contentType} based on this research:\n\n{research}\n\nEach should reference specific trends found. Include why each hook works.",
+      "model": "sonnet",
+      "inputFrom": "research",
+      "outputKey": "content",
+      "estimatedTime": "1-2 min"
+    }
+  ]
+}

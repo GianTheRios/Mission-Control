@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ff7-bg-dark: #000018;
+  --ff7-bg-panel: #0000aa;
+  --ff7-border: #4848b8;
+  --ff7-border-light: #6868d8;
+  --ff7-text: #ffffff;
+  --ff7-text-shadow: 2px 2px 0px #000000;
+  --ff7-hp: #00cc00;
+  --ff7-mp: #00cccc;
+  --ff7-limit: #ccaa00;
+  --ff7-gradient-start: #2020a0;
+  --ff7-gradient-end: #000020;
+}
+
+body {
+  font-family: 'Press Start 2P', cursive;
+  background: linear-gradient(135deg, #000040 0%, #000020 50%, #000010 100%);
+  min-height: 100vh;
+  color: var(--ff7-text);
+  overflow-x: hidden;
+}
+
+.mission-control {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  position: relative;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  min-height: 0;
+}
+
+.panel-title {
+  font-size: 14px;
+  color: var(--ff7-text);
+  text-shadow: var(--ff7-text-shadow);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--ff7-border);
+  letter-spacing: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ff7-bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ff7-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ff7-border-light);
+}
+
+/* Responsive — Tablet */
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+  }
+  
+  .mission-control {
+    padding: 10px;
+    gap: 10px;
+  }
+}
+
+/* Responsive — Mobile */
+@media (max-width: 500px) {
+  .mission-control {
+    padding: 6px;
+    gap: 6px;
+  }
+
+  .main-content {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .panel-title {
+    font-size: 11px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+  }
+
+  .toast {
+    left: 10px;
+    right: 10px;
+    max-width: none;
+    top: 10px;
+  }
+}
+
+/* Toast notifications */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, var(--ff7-gradient-start) 0%, var(--ff7-gradient-end) 100%);
+  border: 2px solid #848484;
+  border-right-color: #303030;
+  border-bottom-color: #303030;
+  outline: 2px solid #303030;
+  outline-offset: 2px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 1000;
+  animation: toast-in 0.3s ease-out;
+  max-width: 320px;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.toast--success {
+  border-color: #00cc00;
+}
+
+.toast--error {
+  border-color: #ff4444;
+}
+
+.toast-icon {
+  font-size: 14px;
+}
+
+.toast--success .toast-icon {
+  color: #00cc00;
+}
+
+.toast--error .toast-icon {
+  color: #ff4444;
+}
+
+.toast-message {
+  font-size: 8px;
+  color: #fff;
+  text-shadow: 1px 1px 0 #000;
+  line-height: 1.5;
+}

@@ -1,0 +1,38 @@
+{
+  "scout-1771541281157": {
+    "type": "scout",
+    "task": "Research top trending meal prep ideas on TikTok",
+    "status": "failed",
+    "model": "kimi",
+    "startedAt": "2026-02-19T22:48:01.157Z",
+    "failedAt": "2026-02-19T23:01:00.000Z",
+    "reason": "Process not found, likely crashed"
+  },
+  "scout-1771541393254": {
+    "type": "scout",
+    "task": "test task",
+    "status": "failed",
+    "model": "kimi",
+    "startedAt": "2026-02-19T22:49:53.254Z",
+    "failedAt": "2026-02-19T23:01:00.000Z",
+    "reason": "Process not found, likely crashed"
+  },
+  "scout-1771542083733": {
+    "type": "scout",
+    "task": "Research trending hashtags for meal prep on TikTok",
+    "status": "completed",
+    "model": "kimi",
+    "startedAt": "2026-02-19T23:01:23.733Z",
+    "outputFile": "scout-1771542083733.md",
+    "completedAt": "2026-02-19T23:01:27.136Z"
+  },
+  "copysmith-1771542781747": {
+    "type": "copysmith",
+    "task": "Write 3 TikTok hooks for Meal AI app featuring ingredient scanning",
+    "status": "completed",
+    "model": "sonnet",
+    "startedAt": "2026-02-19T23:13:25.651Z",
+    "outputFile": "copysmith-1771542781747.md",
+    "completedAt": "2026-02-19T23:14:10.284Z"
+  }
+}

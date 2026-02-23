@@ -1,0 +1,39 @@
+{
+  "id": "competitor-watch",
+  "name": "Competitor Watch",
+  "description": "Monitor a competitor's public activity and report changes",
+  "icon": "👁️",
+  "estimatedTime": "Ongoing",
+  "estimatedCost": "$0.02/check",
+  "variables": [
+    {
+      "name": "competitor",
+      "label": "Competitor Name",
+      "placeholder": "e.g., Mealime, Yummly",
+      "required": true
+    },
+    {
+      "name": "focus",
+      "label": "Watch For",
+      "placeholder": "pricing, features, marketing",
+      "default": "pricing and marketing"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "agent": "scout",
+      "name": "Initial Audit",
+      "task": "Audit {competitor}'s current {focus}. Document: current state, recent changes, strengths, weaknesses. Save detailed report.",
+      "model": "kimi",
+      "outputKey": "baseline",
+      "estimatedTime": "3-5 min"
+    }
+  ],
+  "recurring": {
+    "enabled": true,
+    "interval": "6h",
+    "maxRuns": 28,
+    "compareTo": "baseline"
+  }
+}
