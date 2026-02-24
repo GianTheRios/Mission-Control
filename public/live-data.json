@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-02-23T18:57:09.042Z",
+  "generatedAt": "2026-02-24T06:12:10.934Z",
   "missions": {
     "active": [
       {
@@ -131,14 +131,14 @@
       "role": "Lead Agent",
       "status": "active",
       "hp": {
-        "current": 712,
+        "current": 202,
         "max": 1000
       },
       "mp": {
         "current": 100,
         "max": 100
       },
-      "limit": 29,
+      "limit": 80,
       "skills": [
         "Web Search",
         "Browser Control",
@@ -173,7 +173,7 @@
       "equip": {
         "model": "claude-sonnet-4-6",
         "thinking": "Low",
-        "context": "58K / 200K tokens",
+        "context": "160K / 200K tokens",
         "compaction": "safeguard"
       },
       "tasks": [
@@ -191,7 +191,7 @@
         }
       ],
       "stats": {
-        "contextUsed": 57566,
+        "contextUsed": 159542,
         "contextMax": 200000,
         "totalCost": 0,
         "budgetMax": 50
