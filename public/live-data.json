@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-02-24T06:17:12.025Z",
+  "generatedAt": "2026-04-06T23:37:00.737Z",
   "missions": {
     "active": [
       {
@@ -131,14 +131,14 @@
       "role": "Lead Agent",
       "status": "active",
       "hp": {
-        "current": 186,
+        "current": 773,
         "max": 1000
       },
       "mp": {
         "current": 100,
         "max": 100
       },
-      "limit": 81,
+      "limit": 23,
       "skills": [
         "Web Search",
         "Browser Control",
@@ -155,25 +155,15 @@
           "color": "#ff4444"
         },
         {
-          "name": "claude-sonnet-4-6",
-          "type": "model",
-          "color": "#ff8844"
-        },
-        {
-          "name": "claude-opus-4-6",
-          "type": "model",
-          "color": "#ff8844"
-        },
-        {
           "name": "brave",
           "type": "tool",
           "color": "#44ff44"
         }
       ],
       "equip": {
-        "model": "claude-sonnet-4-6",
+        "model": "kimi-k2.5",
         "thinking": "Low",
-        "context": "163K / 200K tokens",
+        "context": "58K / 256K tokens",
         "compaction": "safeguard"
       },
       "tasks": [
@@ -206,13 +196,13 @@
           "status": "active"
         },
         {
-          "name": "fun.xyz",
+          "name": ".env — FIXED:",
           "status": "active"
         }
       ],
       "stats": {
-        "contextUsed": 162714,
-        "contextMax": 200000,
+        "contextUsed": 58168,
+        "contextMax": 256000,
         "totalCost": 0,
         "budgetMax": 50
       }
@@ -356,7 +346,7 @@
     }
   ],
   "systemConfig": {
-    "gateway": "OpenClaw v2026.2.12",
+    "gateway": "OpenClaw v2026.4.5",
     "channel": "Telegram",
     "mode": "local",
     "heartbeat": "Off",
